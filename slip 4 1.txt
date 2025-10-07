@@ -1,0 +1,62 @@
+Slip 4-Write a program to print an array after changing the rows and
+columns of a given two-dimensional array.
+
+import java.util.*;
+
+public class Slip4
+
+{
+
+public static void main(String[] args)
+{
+Scanner sc=new Scanner(System.in);
+int q=0;
+System.out.println(&quot;Enter the array limit:Rows and
+
+Columns&quot;);
+
+int r=sc.nextInt();
+int c=sc.nextInt();
+int a[][]=new int[r][c];
+
+System.out.println(&quot;Enter the array Element of Matrix A&quot;);
+for(int i=0;i&lt;r;i++)
+{
+for (int j=0;j&lt;c;j++)
+{
+a[i][j]=sc.nextInt();
+}
+}
+
+System.out.println(&quot; Array Element Before
+
+Transformation&quot;);
+
+for(int i=0;i&lt;r;i++)
+{
+for (int j=0;j&lt;c ;j++)
+{
+System.out.print(a[i][j]+&quot; &quot;);
+}
+System.out.println();
+}
+
+System.out.println(&quot;Transpose of Matrix A &quot;);
+for(int i=0;i&lt;r;i++)
+
+{
+for (int j=0;j&lt;c;j++)
+{
+
+System.out.print(&quot; &quot;+a[j][i]);
+}
+
+System.out.println(&quot; &quot;);
+}
+
+}
+
+}
+
+}
+}
